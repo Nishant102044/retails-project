@@ -80,7 +80,7 @@ The Retail Sales Analysis Project is designed to analyze retail business perform
 
 ## Author
 
-**Nishant Kumar**
+**Nishant **
 
 GitHub Profile:
 https://github.com/Nishant102044

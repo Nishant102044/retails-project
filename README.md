@@ -1,4 +1,6 @@
 # Retail Sales Analysis Project
+<img width="947" height="538" alt="project4" src="https://github.com/user-attachments/assets/dc7b4325-506f-45b5-a672-438d551df862" />
+
 
 ## Project Overview
 
